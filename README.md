@@ -8,7 +8,7 @@ The workshop guides participants through the entire data exchange process in six
 
 **Ordering (Order):** Participants choose services from a "menu," where each "drink" corresponds to a real core function of the platform (e.g., "Recommendations for You/Classical Milk Tea," "Video Editing/Lemonade").
 
-**Data Verification (Data Check): **After selecting a service, participants receive a double-sided "recipe card."
+**Data Verification (Data Check):** After selecting a service, participants receive a double-sided "recipe card."
   -Front (Default): The design is simple and appealing, showcasing the broad data permissions that are enabled by default, encouraging users to accept quickly.
   -Back (Custom): The design is complex and dense, filled with tiny switches and options, simulating how the platform buries custom privacy settings deep within the menu.
 
@@ -22,7 +22,9 @@ The workshop guides participants through the entire data exchange process in six
 
 ## How to Use This Project (How to Use)
 This project serves as a communication tool, providing two usage scenarios:
+
 **Scenario One:** Discussing Covered Topics If the public wishes to explore privacy dilemmas similar to those addressed in this workshop (such as social pressure or failures of informed consent), they can directly adopt the processes and materials of this project as a replicable template for organizing activities.
+
 **Scenario Two:** Exploring New Topics If new privacy issues (such as algorithmic bias in AI recruitment) are to be discussed, a simple template cannot be applied; it requires:
 1. Researching to accurately define new privacy harms.
 2. Inventing new metaphors to transform new issues into tangible experiences (for example, what are the new "ice cubes" and "flat straws"?).
